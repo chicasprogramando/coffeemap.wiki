@@ -11,5 +11,7 @@
 * [VueJS Fundamentals (videos)](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
 
 # JavaScript:
+[Próximamente]
 
 # HTML / CSS:
+[Próximamente]
