@@ -11,8 +11,8 @@
 * [VueJS Fundamentals (videos)](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
 
 # GIT:
-* [Primeros pasos](https://git-scm.com/book/es/v1/Empezando)
-* [git - the simple guide](http://rogerdudler.github.io/git-guide/)
+* [Documentación oficial](https://git-scm.com/book/es/v1/Empezando)
+* [The simple guide](http://rogerdudler.github.io/git-guide/)
 
 # JavaScript:
 [Próximamente]
