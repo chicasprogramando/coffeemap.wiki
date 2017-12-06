@@ -19,5 +19,7 @@
 * [BrowserStack](https://www.browserstack.com/)
 * [Can I use...?](https://caniuse.com/)
 * [Flexbox Froggy](http://flexboxfroggy.com/)
+
+# General:
 * [Visual Studio Code Shortcuts](https://code.visualstudio.com/docs/getstarted/keybindings)
 * [Cheat Sheets](https://devhints.io/)
