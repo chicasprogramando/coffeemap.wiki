@@ -1,4 +1,8 @@
-## Estructura del proyecto
+## Template utilizado
+
+El proyecto utiliza el template **webpack** de [vuejs-templates](https://github.com/vuejs-templates/webpack).
+
+## Archivos / Directorios
 
 - **/dist/**: directorio donde se guarda el proyecto final, listo para ser subido.
 - **/config/**: configuración base de webpack.
