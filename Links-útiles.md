@@ -5,6 +5,7 @@
 * [Introducción a VueJS](https://www.adictosaltrabajo.com/tutoriales/introduccion-a-vue-js/)
 * [VueJS The Basics](https://coligo.io/vuejs-the-basics/)
 * [VueJS Fundamentals (videos)](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
+* [Creando componentes](https://elabismodenull.wordpress.com/2017/05/02/vuejs-creando-componentes/)
 
 # GIT:
 * [Documentación oficial](https://git-scm.com/book/es/v1/Empezando)
