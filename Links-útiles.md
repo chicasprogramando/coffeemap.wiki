@@ -26,3 +26,4 @@
 # General:
 * [Cheat Sheets](https://devhints.io/)
 * [Visual Studio Code Shortcuts](https://code.visualstudio.com/docs/getstarted/keybindings)
+* [Estilos para Google Maps](https://snazzymaps.com)
